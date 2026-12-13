@@ -486,10 +486,28 @@ def paint_osm(img, cat):
             d.line([P(0, -0.8), P(0, 0.8)], fill=1, width=2)
             d.line([P(-0.45, -0.55), P(0.45, -0.55)], fill=1, width=1)
             d.line([P(-0.45, 0.55), P(0.45, 0.55)], fill=1, width=1)
+        elif sport == "beachvolleyball":
+            # Sand, a white boundary of tape and the net across the middle.
+            sub[area] = np.array((226, 206, 160), np.float32)
+            gy, gx = np.mgrid[0:h, 0:w]
+            rake = (np.mod(gx + gy, 6) < 1) & area
+            sub[rake] = np.array((214, 194, 148), np.float32)
+            d.polygon([P(-0.86, -0.8), P(0.86, -0.8), P(0.86, 0.8), P(-0.86, 0.8)], outline=1, width=2)
+            d.line([P(0, -0.92), P(0, 0.92)], fill=1, width=3)
+        elif sport == "boules":
+            sub[area] = np.array((198, 184, 150), np.float32)
+            d.polygon([tuple(p) for p in pts], outline=1, width=1)
+        elif sport in ("basketball", "multi", "skateboard", "table_tennis", "volleyball", "handball"):
+            # Small hard courts: asphalt or tiles with a single outline, no football markings.
+            sub[area] = np.array((128, 130, 132), np.float32) if sport != "table_tennis" else sub[area]
+            d.polygon([P(-0.88, -0.8), P(0.88, -0.8), P(0.88, 0.8), P(-0.88, 0.8)], outline=1, width=2)
+            if sport in ("basketball", "multi"):
+                r = 1.8 / GROUND_RES
+                d.ellipse([c[0] - r, c[1] - r, c[0] + r, c[1] + r], outline=1, width=2)
         elif sport == "equestrian":
             sub[area] = np.array((214, 196, 154), np.float32)
             d.polygon([tuple(p) for p in pts], outline=1, width=2)
-        elif t.get("leisure") == "pitch":
+        elif t.get("leisure") == "pitch" and sport in (None, "soccer", "football", "hockey", "field_hockey", "korfball", "rugby", "american_football"):
             # Football: mowing stripes and the full set of lines, scaled to the pitch.
             gy, gx = np.mgrid[0:h, 0:w]
             along = (gx - c[0]) * ua[0] + (gy - c[1]) * ua[1]

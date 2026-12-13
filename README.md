@@ -1,10 +1,19 @@
-# Isometric Helenaveen
+# Isometric Uden
 
-Hi, I'm [@jankeesvw](https://x.com/intent/follow?screen_name=jankeesvw) on X. I rebuilt my village Helenaveen in isometric pixel art, with Claude Code and nothing but open data. See it live at [jankeesvw.github.io/isometric-helenaveen](https://jankeesvw.github.io/isometric-helenaveen/).
+A zoomable isometric pixel-art map of Uden (gemeente Maashorst, Noord-Brabant), 4 × 4.5 km from the Bitswijk to Uden-Zuid, built from Dutch open data. It is a remix of [Isometric Helenaveen](https://jankeesvw.github.io/isometric-helenaveen/) by [@jankeesvw](https://x.com/jankeesvw), whose code and pipeline it follows almost step for step. Live at [lucashuizinga.github.io/isometric-uden](https://lucashuizinga.github.io/isometric-uden/).
 
-A zoomable isometric pixel-art map of Helenaveen, 3.5 × 5.5 km from the A67 north along the Soemeersingel to the Willem III-hoeve, in the spirit of [isometric.nyc](https://cannoneyed.com/projects/isometric-nyc). Where that project painted every tile with a fine-tuned image model, this one is rendered procedurally from Dutch open data, so it is exact, seamless and rebuilds in about two minutes.
+The map opens on MuzeRijk, the community centre of the Bitswijk (Klarinetstraat 4). In December its Wintermarkt stands on the lawn in front of the entrance, with a Christmas tree and string lights in the evening; the rest of the year four people play on the beach volleyball court beside it. Two MuzeMobiel golf carts, the volunteer transport service of MuzeRijk, drive around the Bitswijk. 34 places carry a short story with a source and, where Commons has one, a photo; the tour "Uden van toen" walks along 14 moments in the town's history, from the castle at the Vorstenburg to MuzeRijk.
 
-## Pipeline
+### What changed from Helenaveen
+
+- `scripts/config.py`: the area (RD 169000 to 173000, 405750 to 410250) and `HOME`, MuzeRijk.
+- `scripts/fetch.py`: the 3D BAG comes in 1 km squares side by side (Uden has 23,000 buildings), addresses per postcode area (the PDOK locatieserver pages no further than 10,000), and an Overpass answer only counts when it is real JSON.
+- `scripts/build_ground.py`: beach volleyball courts are sand with a net line, and small courts (boules, basketball, table tennis) no longer get football markings.
+- `scripts/landmarks.py` and `scripts/build_history.py`: Uden's places, series and tour, researched from the BHIC, Wikipedia, ReliWiki, the Rijksmonumentenregister and MuzeRijk's own site.
+- `viewer/index.html`: the Wintermarkt and volleyball scene at MuzeRijk instead of the swimmers in the Helenavaart, the MuzeMobiel carts, Uden's quick buttons, and street lamps across the whole town.
+- `render/shoot.mjs`: screenshots of the running viewer.
+
+## Pipeline (as in Isometric Helenaveen)
 
 Run `./build.sh` for everything. The steps:
 
@@ -25,6 +34,8 @@ Overlays (search, hover outlines, walking routes, the tour, traffic) are JSON fi
 
 `node render/run.mjs crop <x> <y> <w> <h> --scale 4 --out out/crop.png` renders one region of the full image in a second, which is the fastest way to try a shader or palette change. `node render/run.mjs crop 0 0 2546 1303 --scale 0.6` gives an overview of the whole map.
 
-## Data
+## Data and licences
 
-3D BAG (TU Delft, 3DGI, CC BY 4.0), BGT (CC0), AHN (CC0), BAG addresses and the aerial photo (Beeldmateriaal Nederland, CC BY 4.0), all via [PDOK](https://www.pdok.nl). Points of interest, pitches and graveyards from OpenStreetMap (ODbL). Building descriptions from Monumenten in Nederland: Noord-Brabant (1997).
+3D BAG (TU Delft, 3DGI, CC BY 4.0), BGT (CC0), AHN (CC0), BAG addresses and the aerial photo (Beeldmateriaal Nederland, CC BY 4.0), all via [PDOK](https://www.pdok.nl). Roads, paths, pitches, walking routes and points of interest from OpenStreetMap (ODbL). Photos from Wikimedia Commons, each credited on its card with author and licence (mostly CC BY-SA, some CC BY, CC0 or public domain). Stories written for this map from the sources linked on each card. Music: My Street by congusbongus (CC0).
+
+The code of Isometric Helenaveen has no licence file; this remix keeps a visible credit to it on the map and in this README.

@@ -13,7 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from config import CHUNK, NX, NY, RAW, XMAX, XMIN, YMAX, YMIN
 
-UA = {"User-Agent": "isometric-helenaveen/0.1"}
+UA = {"User-Agent": "isometric-uden/0.1"}
 RD = "http://www.opengis.net/def/crs/EPSG/0/28992"
 
 BGT_COLLECTIONS = [
@@ -54,22 +54,38 @@ def get(url, binary=False, tries=5):
             time.sleep(2 * (attempt + 1))
 
 
+def fetch_3dbag_tile(x0, y0, x1, y1):
+    """One square of the 3D BAG, page by page (the API serves 100 buildings a page)."""
+    url = f"https://api.3dbag.nl/collections/pand/items?bbox={x0},{y0},{x1},{y1}&limit=100"
+    feats = []
+    while url:
+        page = get(url)
+        transform = page["metadata"]["transform"]
+        for feat in page["features"]:
+            feat["transform"] = transform
+            feats.append(feat)
+        url = next((l["href"] for l in page["links"] if l["rel"] == "next"), None)
+    return feats
+
+
 def fetch_3dbag():
+    """A town has tens of thousands of buildings: fetch the area in 1 km squares side by side, and keep each building
+    once (one that crosses a square's edge comes back from both)."""
     out = RAW / "3dbag.jsonl"
     if out.exists():
         return
-    url = f"https://api.3dbag.nl/collections/pand/items?bbox={XMIN},{YMIN},{XMAX},{YMAX}&limit=100"
-    n = 0
-    with open(out.with_suffix(".tmp"), "w") as f:
-        while url:
-            page = get(url)
-            transform = page["metadata"]["transform"]
-            for feat in page["features"]:
-                feat["transform"] = transform
+    step = 1000
+    tiles = [(x, y, min(x + step, XMAX), min(y + step, YMAX)) for x in range(XMIN, XMAX, step) for y in range(YMIN, YMAX, step)]
+    seen, n = set(), 0
+    with ThreadPoolExecutor(8) as pool, open(out.with_suffix(".tmp"), "w") as f:
+        for feats in pool.map(lambda t: fetch_3dbag_tile(*t), tiles):
+            for feat in feats:
+                if feat["id"] in seen:
+                    continue
+                seen.add(feat["id"])
                 f.write(json.dumps(feat) + "\n")
                 n += 1
-            url = next((l["href"] for l in page["links"] if l["rel"] == "next"), None)
-            print(f"3dbag {n}/{page['numberMatched']}", file=sys.stderr)
+            print(f"3dbag {n}", file=sys.stderr)
     out.with_suffix(".tmp").rename(out)
 
 
@@ -133,23 +149,27 @@ def fetch_ahn(cov, ix, iy, chunk=CHUNK):
 
 
 def fetch_addresses():
-    """Every BAG address in Helenaveen, for the viewer's search box."""
+    """Every BAG address in Uden, for the viewer's search box. The locatieserver pages no further than 10,000 results,
+    so ask per postcode area (Uden is 5400 to 5409)."""
     out = RAW / "addresses.json"
     if out.exists():
         return
-    pts, start = [], 0
-    while True:
-        q = urllib.parse.urlencode(
-            {"q": "*", "fq": ["woonplaatsnaam:Helenaveen", "type:adres"], "fl": "weergavenaam,centroide_rd", "rows": 100, "start": start},
-            doseq=True,
-        )
-        d = get(f"https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?{q}")["response"]
-        for doc in d["docs"]:
-            x, y = (float(v) for v in doc["centroide_rd"][6:-1].split())
-            pts.append((x, y, doc["weergavenaam"]))
-        start += 100
-        if start >= d["numFound"]:
-            break
+    pts = []
+    for pc in range(5400, 5410):
+        start = 0
+        while True:
+            q = urllib.parse.urlencode(
+                {"q": "*", "fq": ["woonplaatsnaam:Uden", "type:adres", f"postcode:{pc}*"], "fl": "weergavenaam,centroide_rd",
+                 "rows": 100, "start": start},
+                doseq=True,
+            )
+            d = get(f"https://api.pdok.nl/bzk/locatieserver/search/v3_1/free?{q}")["response"]
+            for doc in d["docs"]:
+                x, y = (float(v) for v in doc["centroide_rd"][6:-1].split())
+                pts.append((x, y, doc["weergavenaam"]))
+            start += 100
+            if start >= d["numFound"]:
+                break
     out.write_text(json.dumps(pts))
 
 
@@ -159,7 +179,11 @@ def overpass(out, q, what):
         try:
             req = urllib.request.Request(f"https://{host}", data=urllib.parse.urlencode({"data": q}).encode(), headers=UA)
             with urllib.request.urlopen(req, timeout=180) as r:
-                out.write_bytes(r.read())
+                data = r.read()
+            # A busy server can answer 200 with an HTML error page; only keep a real answer.
+            if "elements" not in json.loads(data):
+                raise ValueError("no elements in the answer")
+            out.write_bytes(data)
             return
         except Exception as e:  # noqa: BLE001
             print(f"overpass {host}: {e}", file=sys.stderr)

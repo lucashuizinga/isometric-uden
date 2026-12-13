@@ -15,7 +15,7 @@ import urllib.parse
 import numpy as np
 
 from build_history import commons_thumb, download
-from config import BUILD, CX, CY, VIEWS
+from config import BUILD, CX, CY, HOME, VIEWS
 from geo import screen as project
 
 PHOTOS = BUILD / "photos"
@@ -73,8 +73,8 @@ def main():
     print(f"{len(out)} hotspots, {sum('text' in s or 'stop' in s for s in out)} with a story, {len(cats)} categories")
 
 
-def walk(idx, spots, start=(191850, 377850)):
-    """Order a category as a walk: the place nearest the village first, then each time the nearest next one."""
+def walk(idx, spots, start=HOME):
+    """Order a category as a walk: the place nearest the starting point (MuzeRijk) first, then each time the nearest next one."""
     pos = lambda i: (spots[i]["x"], spots[i]["y"])
     dist = lambda a, b: math.hypot(a[0] - b[0], a[1] - b[1])
     path, todo, here = [], idx[:], start
