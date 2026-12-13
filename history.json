@@ -1,0 +1,351 @@
+{
+ "stops": [
+  {
+   "n": 1,
+   "year": "ca. 1200",
+   "title": "Kasteel en klooster aan de Vorstenburg",
+   "text": "Rond 1200 stond aan de Vorstenburg het kasteel van de heren van Uden. In 1652 bouwden de Kruisheren er een klooster, dat in 1713 overging naar de Birgittinessen uit Koudewater. Napoleon liet het klooster in 1812 in beslag nemen, maar de zusters keerden terug en wonen hier nog altijd. Sinds 1974 zit in een vleugel het museum dat nu Museum Krona heet.",
+   "x": 170224.1,
+   "y": 407460.0,
+   "h": 0,
+   "zoom": 1.2,
+   "source": {
+    "label": "BHIC, Uden in jaartallen",
+    "url": "https://www.bhic.nl/ontdekken/verhalen/uden-in-jaartallen"
+   },
+   "more": "https://abdijuden.nl/",
+   "photos": [
+    {
+     "src": "history/01_0.jpg?v=faba9d4f",
+     "credit": "Abdij Maria Refugie in 2010, Kasteelbeer, CC BY-SA 3.0 NL",
+     "url": "https://commons.wikimedia.org/wiki/File:Vorstenburgh.jpg"
+    },
+    {
+     "src": "history/01_1.jpg?v=faba9d4f",
+     "credit": "Het Birgittinessenklooster in 1956, Flip Delemarre (Rijksdienst voor het Cultureel Erfgoed), CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Birgittenessenklooster%20-%20Uden%20-%2020210878%20-%20RCE.jpg"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "year": "1943",
+   "title": "Weggevoerd uit de Sint-Janstraat",
+   "text": "In de Sint-Janstraat woonde de joodse familie Van Zwanenbergh. In 1943 werden David, Judith en Antoinetta van Zwanenbergh opgepakt, via Westerbork naar Sobibor gebracht en daar vermoord. Drie struikelstenen in de stoep noemen hun namen; aan de Veghelsedijk 34 ligt een steen voor Helena Seijffers, die hetzelfde lot trof.",
+   "x": 170435.2,
+   "y": 407670.9,
+   "h": 0,
+   "zoom": 1.2,
+   "source": {
+    "label": "Werkgroep Struikelstenen Uden",
+    "url": "https://www.struikelstenen-uden.nl/"
+   },
+   "more": "https://nl.wikipedia.org/wiki/Lijst_van_Stolpersteine_in_Maashorst",
+   "photos": [
+    {
+     "src": "history/10_0.jpg?v=faba9d4f",
+     "credit": "Struikelsteen voor David van Zwanenbergh in 2023, Francisco Peralta Torrejón, CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Stolperstein%20f%C3%BCr%20David%20van%20Zwanenbergh%20%28Uden%29.jpg"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "year": "1868",
+   "title": "Het Prilleke op de Biggenmarkt",
+   "text": "De Markt heette vroeger de Biggenmarkt: een grasveld met boerderijen eromheen, waar de weekmarkt tot bloei kwam. Vanaf 1868 stond hier het Prilleke, een linde die in kelkvorm was gesnoeid. Op 20 mei 2006 brak de boom af in een voorjaarsstorm, en nog dezelfde nacht zaagden mensen er stukken af als aandenken.",
+   "x": 170859.6,
+   "y": 407583.3,
+   "h": 0,
+   "zoom": 1.2,
+   "source": {
+    "label": "Boomzorg, Herrijzenis van het Prilleke in Uden (Henry Kuppen)",
+    "url": "https://www.boomzorg.nl/upload/artikelen/bz213prilleke.pdf"
+   },
+   "more": "https://nl.wikipedia.org/wiki/Uden_(plaats)",
+   "photos": [
+    {
+     "src": "history/05_0.jpg?v=faba9d4f",
+     "credit": "De Markt met het oude raadhuis in 1993, Paul van Galen (Rijksdienst voor het Cultureel Erfgoed), CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Markt%20met%20Raadhuis%20-%20Uden%20-%2020286163%20-%20RCE.jpg"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "year": "1938",
+   "title": "Een raadhuis aan de Markt",
+   "text": "Aan de Markt verrees in 1937 en 1938 een nieuw raadhuis naar ontwerp van Cor Roffelsen. Het bleef het bestuurscentrum tot 1980; op 29 januari 1981 opende ernaast het nieuwe gemeentehuis. De oude raadzaal is nu de trouwzaal van Uden.",
+   "x": 170887.3,
+   "y": 407583.3,
+   "h": 0,
+   "zoom": 1.2,
+   "source": {
+    "label": "Rijksmonumentenregister, monument 512980",
+    "url": "https://monumentenregister.cultureelerfgoed.nl/monumenten/512980"
+   },
+   "more": "https://www.bhic.nl/ontdekken/verhalen/uden-in-jaartallen",
+   "photos": [
+    {
+     "src": "history/09_0.jpg?v=faba9d4f",
+     "credit": "Het oude raadhuis in 2008, Jurgen Pigmans, CC BY-SA 3.0 NL",
+     "url": "https://commons.wikimedia.org/wiki/File:Oude%20Raadhuis%20Uden.jpg"
+    },
+    {
+     "src": "history/09_1.jpg?v=faba9d4f",
+     "credit": "Het raadhuis uit 1937 in de avondzon, 2007, Sebastián (Guadalajara), CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:NL-Uden-Raadhuis%201937.jpg"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "year": "1873",
+   "title": "Het Duits Lijntje",
+   "text": "Op 15 juli 1873 werd de spoorlijn van Boxtel naar Wesel geopend, en Uden kreeg een station aan de Stationsstraat. Over dit Duits Lijntje reden ook vorsten: in 1899 passeerden de Duitse keizer en keizerin per trein. Het personenvervoer stopte in 1950 en het stationsgebouw is in 1982 gesloopt.",
+   "x": 171157.9,
+   "y": 407345.0,
+   "h": 0,
+   "zoom": 1.2,
+   "source": {
+    "label": "BHIC, Uden in jaartallen",
+    "url": "https://www.bhic.nl/ontdekken/verhalen/uden-in-jaartallen"
+   },
+   "more": "https://nl.wikipedia.org/wiki/Station_Uden",
+   "photos": [
+    {
+     "src": "history/06_0.jpg?v=faba9d4f",
+     "credit": "Station Uden rond 1900, maker onbekend, via Guadalajara, CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Station%20uden.jpg"
+    },
+    {
+     "src": "history/06_1.jpg?v=faba9d4f",
+     "credit": "Een overgebleven overweg van het Duits Lijntje, Pim van Tend, CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Overweguden01.jpg"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "year": "1925",
+   "title": "Volleybal in het missiehuis",
+   "text": "Aan de Volkelseweg hadden de zusters Ursulinen sinds 1845 een pensionaat voor meisjes; in 1911 werd het missiehuis Sint-Willibrord van de paters van Steyl. Pater Simon Buis bracht in 1925 het volleybal mee uit Amerika, en in dit missiehuis werd het spel voor het eerst in Nederland gespeeld. In augustus 1944 bliezen de Duitsers het gebouw op; nu ligt hier het gemeentelijk sportpark.",
+   "x": 172006.2,
+   "y": 406984.0,
+   "h": 0,
+   "zoom": 1.2,
+   "source": {
+    "label": "Wikipedia, Missiehuis (Uden)",
+    "url": "https://nl.wikipedia.org/wiki/Missiehuis_(Uden)"
+   },
+   "more": "https://nl.wikipedia.org/wiki/Simon_Buis",
+   "photos": [
+    {
+     "src": "history/08_0.jpg?v=faba9d4f",
+     "credit": "De kapel van pensionaat Nazareth in 1896, Jules David (Erfgoedcentrum Nederlands Kloosterleven), publiek domein",
+     "url": "https://commons.wikimedia.org/wiki/File:Kapel%20Ursulinenklooster%20Uden%2C%20BM-Z117-174002%20%28J%20David%29.jpg"
+    },
+    {
+     "src": "history/08_1.jpg?v=faba9d4f",
+     "credit": "Leerlingen van pensionaat Nazareth rond 1896, Jules David, publiek domein",
+     "url": "https://commons.wikimedia.org/wiki/File:Pensionaat%20Ursulinenklooster%20Uden%20%28J%20David%29.jpg"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "year": "1965",
+   "title": "Knoerissenrijk",
+   "text": "In 1965 werd carnavalsstichting De Knoerissen opgericht, en sindsdien heet Uden met carnaval Knoerissenrijk. De naam verwijst naar de biggen- en varkensmarkt van vroeger: de inwoners heten dan Knoerissen en Mienekes, geregeerd door prinsen uit het geslacht Porcellus. Daarvoor stonden Udenaren bekend als Keienschijters, naar de oerstenen in de Udense bodem.",
+   "x": 170854.7,
+   "y": 407823.6,
+   "h": 0,
+   "zoom": 1.2,
+   "source": {
+    "label": "Wikipedia, Uden (plaats)",
+    "url": "https://nl.wikipedia.org/wiki/Uden_(plaats)"
+   },
+   "more": "https://www.bhic.nl/ontdekken/verhalen/uden-in-jaartallen",
+   "photos": [
+    {
+     "src": "history/13_0.jpg?v=faba9d4f",
+     "credit": "Varkens van Hanneke Mols-van Gool op het Mondriaanplein in 2025, WoodenSpoon, CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Uden%20Varkens%20Hanneke%20Mols-van%20Gool%20Mondriaanplein.jpg"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "year": "1886",
+   "title": "De kerk brandt af",
+   "text": "Op zondagmiddag 4 april 1886 brandde de oude Sint-Petruskerk af, die er sinds ongeveer 1300 stond, een stuk noordelijker dan de kerk van nu. In de fundamenten van de ruïne vond men een steen met de runentekst WOT. Pastoor Spierings liet aan de Kerkstraat een nieuwe kerk bouwen naar ontwerp van Carl Weber, die bisschop Godschalk op 13 en 14 april 1890 wijdde.",
+   "x": 170534.2,
+   "y": 407859.3,
+   "h": 0,
+   "zoom": 1.2,
+   "source": {
+    "label": "BHIC, Uden in jaartallen",
+    "url": "https://www.bhic.nl/ontdekken/verhalen/uden-in-jaartallen"
+   },
+   "more": "https://nl.wikipedia.org/wiki/Sint-Petrus%27_Stoel_van_Antiochi%C3%ABkerk_(Uden)",
+   "photos": [
+    {
+     "src": "history/07_0.jpg?v=faba9d4f",
+     "credit": "De ruïne van de oude Sint-Petruskerk na de brand van 1886, maker onbekend, publiek domein",
+     "url": "https://commons.wikimedia.org/wiki/File:Udenstpetrus1886.jpg"
+    },
+    {
+     "src": "history/07_1.jpg?v=faba9d4f",
+     "credit": "Interieur van de Sint-Petruskerk in 1972, Gerard Dukker (Rijksdienst voor het Cultureel Erfgoed), CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Interieur%20-%20Uden%20-%2020210829%20-%20RCE.jpg"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "year": "1811",
+   "title": "De standerdmolen",
+   "text": "In 1811 kreeg Uden deze standerdmolen, toen nog tussen de huidige Helenastraat en Hooihofstraat. Rond 1917 tot 1919 is hij verplaatst naar het open veld bij de Aalstweg, waar hij meer wind vangt. Vanaf 1922 was hij van de molenaarsfamilie Jetten, en zo kwam hij aan zijn naam.",
+   "x": 169918.5,
+   "y": 408067.7,
+   "h": 0,
+   "zoom": 1.2,
+   "source": {
+    "label": "Wikipedia, Molen van Jetten",
+    "url": "https://nl.wikipedia.org/wiki/Molen_van_Jetten"
+   },
+   "more": "https://www.molenvanjetten.nl/",
+   "photos": [
+    {
+     "src": "history/04_0.jpg?v=faba9d4f",
+     "credit": "De Molen van Jetten in oktober 1961, W.A. Korpershoek (Rijksdienst voor het Cultureel Erfgoed), CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Standaardmolen%20-%20Uden%20-%2020210896%20-%20RCE.jpg"
+    },
+    {
+     "src": "history/04_1.jpg?v=faba9d4f",
+     "credit": "Oude foto van de molen, reproductie door Joop de Koning (Rijksdienst voor het Cultureel Erfgoed), CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Molen%2C%20reproductie%20van%20oude%20foto%20-%20Uden%20-%2020210914%20-%20RCE.jpg"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "year": "1711",
+   "title": "Onze Lieve Vrouw ter Linde",
+   "text": "Na 1667 kwamen pelgrims naar Uden voor Onze Lieve Vrouw ter Linde, na verhalen over wonderlijke genezingen; in 1696 trokken er vier grote processies naar het dorp. In 1711 kwam een nieuwe Mariakapel op de plek van de omgewaaide Marialinde, en de Kruisheren bouwden er hun klooster naast. De kapel die er nu staat is van Caspar Franssen en dateert uit 1904 en 1905.",
+   "x": 170386.9,
+   "y": 408089.1,
+   "h": 0,
+   "zoom": 1.2,
+   "source": {
+    "label": "BHIC, Uden in jaartallen",
+    "url": "https://www.bhic.nl/ontdekken/verhalen/uden-in-jaartallen"
+   },
+   "more": "https://nl.wikipedia.org/wiki/Kruisherenkapel",
+   "photos": [
+    {
+     "src": "history/03_0.jpg?v=faba9d4f",
+     "credit": "De oude kruisherenkapel in maart 1904, kort voor de afbraak, maker onbekend (Rijksdienst voor het Cultureel Erfgoed), CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Kapel%20vanuit%20het%20zuid-westen%20-%20Uden%20-%2020210837%20-%20RCE.jpg"
+    },
+    {
+     "src": "history/03_1.jpg?v=faba9d4f",
+     "credit": "De Kruisherenkapel in 2012, MHB Verkuijlen, CC BY-SA 3.0 NL",
+     "url": "https://commons.wikimedia.org/wiki/File:T.T%20Kapel%20Kruisheren%20Uden.JPG"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "year": "1944",
+   "title": "Bevrijding en de erebegraafplaats",
+   "text": "Op 19 september 1944 trok het Britse leger Uden binnen. Tijdens Operatie Market Garden reden dagelijks duizenden legervoertuigen door Uden over de Corridor, en op 22 september raakte de voorhoede van een Amerikaans parachutistenbataljon in Uden ingesloten toen Duitse troepen de weg afsneden. Op Uden War Cemetery liggen 703 oorlogsslachtoffers, op de plek waar tot 1886 de oude Sint-Petruskerk stond.",
+   "x": 170545.9,
+   "y": 408355.5,
+   "h": 0,
+   "zoom": 1.2,
+   "source": {
+    "label": "BHIC, Uden in jaartallen",
+    "url": "https://www.bhic.nl/ontdekken/verhalen/uden-in-jaartallen"
+   },
+   "more": "https://www.europeremembers.com/pois/551/surrounded-in-uden",
+   "photos": [
+    {
+     "src": "history/11_0.jpg?v=faba9d4f",
+     "credit": "Uden War Cemetery in 2007, Sebastián (Guadalajara), CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:NL-Uden-Uden%20War%20Cemetery%20%285%29.jpg"
+    },
+    {
+     "src": "history/11_1.jpg?v=faba9d4f",
+     "credit": "Uden War Cemetery in 2007, Sebastián (Guadalajara), CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:NL-Uden-Uden%20War%20Cemetery.jpg"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "year": "1638",
+   "title": "De buurtschap Bitswijk",
+   "text": "Ten noorden van het dorp lag de buurtschap Bitswijk, een lint van boerderijen langs een weg die al vóór 1832 bestond. In 1638 vonden de Kruisheren, na hun verbanning uit 's-Hertogenbosch, hier onderdak in een boerderij. In 1890 bouwde de firma J.N. van de Putten op de Bitswijk een graan- en oliemolen. Tot ongeveer 1950 bleef het hier groen en landelijk.",
+   "x": 170342.7,
+   "y": 408946.7,
+   "h": 0,
+   "zoom": 1.2,
+   "source": {
+    "label": "Gemeente Uden, Cultuurhistorie Bitswijk (bestemmingsplan Kop van Bitswijk 2013)",
+    "url": "https://ruimtelijkeplannen.nl/documents/NL.IMRO.0856.BPKopvBitswijk2013-VA01/tb_NL.IMRO.0856.BPKopvBitswijk2013-VA01_4.pdf"
+   },
+   "more": "https://www.bhic.nl/ontdekken/verhalen/uden-in-jaartallen",
+   "photos": [
+    {
+     "src": "history/02_0.jpg?v=faba9d4f",
+     "credit": "Kadasterkaart van 1811 met de Bitswijk, Nationaal Archief, publiek domein",
+     "url": "https://commons.wikimedia.org/wiki/File:Kadasterkaart%201811%20Uden%20Section%20B-5%20de%20Hengstheuvel.jpg"
+    },
+    {
+     "src": "history/02_1.jpg?v=faba9d4f",
+     "credit": "Een boerderij aan de Bitswijk in 1947, G.J.A. Bouma (Rijksdienst voor het Cultureel Erfgoed), CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Voorgevel%20nr.%20L%20404%20-%20Bitswijk%20-%2020488567%20-%20RCE.jpg"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "year": "1964",
+   "title": "Een wijk vol instrumenten",
+   "text": "Op 3 november 1964 ging de Rondweg-Noord open, en ten oosten van de oude buurtschap Bitswijk verrees in een paar jaar een nieuwe wijk. De meeste straten kregen de naam van een muziekinstrument, van Klarinetstraat tot Xylofoonstraat. Volgens de BAG is het grootste deel van de huizen tussen 1964 en 1970 gebouwd, en in 1965 kreeg de wijk een eigen parochie, de Heilige Geest.",
+   "x": 170997.9,
+   "y": 409136.8,
+   "h": 0,
+   "zoom": 1.2,
+   "source": {
+    "label": "BHIC, Uden in jaartallen",
+    "url": "https://www.bhic.nl/ontdekken/verhalen/uden-in-jaartallen"
+   },
+   "more": "https://www.ruimtelijkeplannen.nl/documents/NL.IMRO.1991.BPwoongebieden-VA02/b_NL.IMRO.1991.BPwoongebieden-VA02_tb1.pdf",
+   "photos": [
+    {
+     "src": "history/12_0.jpg?v=faba9d4f",
+     "credit": "Luchtfoto van Uden tussen 1920 en 1940, maker onbekend (NIMH), CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:NIMH%20-%202011%20-%200505%20-%20Aerial%20photograph%20of%20Uden%2C%20The%20Netherlands%20-%201920%20-%201940.jpg"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "year": "2014",
+   "title": "Van sporthalkerk tot MuzeRijk",
+   "text": "In 1967 kreeg de Bitswijk aan de Klarinetstraat de Heilige Geestkerk, een sober gebouw zonder toren dat door de week dienst deed als sportzaal. Na de sluiting in 1994 bouwden leden van volleybalclub Saturnus de kerk in 1996 eigenhandig om tot sporthal De Ring, met de kantine op het oude altaar. In december 2013 werd het eerste deel van MuzeRijk opgeleverd, in 2014 is de kerk gesloopt en in 2015 volgden de appartementen. Scholen, zorg, sport en het buurthuis zitten nu onder één dak.",
+   "x": 170860.3,
+   "y": 409138.6,
+   "h": 0,
+   "zoom": 1.2,
+   "source": {
+    "label": "ReliWiki, Uden, Klarinetstraat 2, Heilige Geest",
+    "url": "https://reliwiki.nl/index.php/Uden,_Klarinetstraat_2_-_Heilige_Geest_(1967_-_1994)"
+   },
+   "more": "https://buurthuis-muzerijk.nl/",
+   "photos": []
+  }
+ ]
+}
